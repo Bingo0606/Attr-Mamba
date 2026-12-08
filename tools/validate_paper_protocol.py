@@ -1,5 +1,3 @@
-"""Validate the fixed evaluation conventions used by the revised manuscript."""
-
 import argparse
 import json
 from pathlib import Path
