@@ -1,10 +1,3 @@
-"""Export saved Attr-Mamba stage states as compact heatmap images.
-
-The evaluator can be run with ``--dump-stage-states`` and a small wrapper can
-save the returned ``stage_states`` dictionary with ``torch.save``. This tool
-does not rerun the model; it only converts those states into deterministic
-visual summaries for Fig. 6-style inspection.
-"""
 
 import argparse
 from pathlib import Path
